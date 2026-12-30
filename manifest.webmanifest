@@ -1,0 +1,9 @@
+{
+  "name": "My Goal Calendar",
+  "short_name": "My Goals",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf0f5",
+  "theme_color": "#f7e9f1",
+  "description": "Kalender target dan kebiasaan bulanan"
+}
